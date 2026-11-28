@@ -92,14 +92,6 @@ My goal is simple: master the fundamentals of ML, build intelligent systems that
 
 </div>
 
-## ⌘ Philosophy
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" />
-
-</div>
-
 ## 🎯 Current Goals
 
 - 🧠 Master Machine Learning and Deep Learning fundamentals
