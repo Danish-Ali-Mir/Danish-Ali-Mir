@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a5f,100:3b82f6&height=220&section=header&text=Danish%20Ali%20Mir&fontSize=58&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20%E2%80%A2%20Software%20Developer&descSize=18&descColor=c9d1d9&descAlignY=60" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a5f,100:3b82f6&height=220&section=header&text=Danish%20Ali%20Mir&fontSize=58&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Deep%20Learning%20%E2%80%A2%20LLMs&descSize=18&descColor=c9d1d9&descAlignY=60" width="100%" alt="banner" />
 
 # Hi 👋, I'm Danish
 
-### AI / ML Student & Developer
+### AI / ML Engineer
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=%3E+Training+models%2C+breaking+things;%3E+Teaching+machines+to+learn;%3E+Python+%7C+C%2B%2B+%7C+R+%7C+Rust;%3E+Building+with+RAG+%2B+LLMs;%3E+Keep+exploring.+Keep+building." alt="Typing SVG" />
 
@@ -21,11 +21,11 @@ Turning data into decisions and ideas into working projects.
 <img src="./snufkin.jpg" width="220" alt="Snufkin" />
 </div>
 
-**Danish Ali Mir** here, a BS Artificial Intelligence student who loves turning ideas into real, working software.
+**Danish Ali Mir** here, an AI / ML engineer (BS Artificial Intelligence) who loves training models and turning data into real predictions.
 
-I'm currently diving deep into **Machine Learning, Retrieval-Augmented Generation (RAG) and Large Language Models**, and I build Python projects to practice what I learn. I'm also drawn to research problems that matter, like **climate prediction, glacier melt and flood risk, and healthcare AI**.
+I work with **Machine Learning, Deep Learning, Retrieval-Augmented Generation (RAG) and Large Language Models**, and I use Python to build and test everything I learn. I'm especially drawn to research problems that matter, like **climate prediction, glacier melt and flood risk, and healthcare AI**.
 
-My goal is simple: strengthen my fundamentals, ship useful AI applications, and grow into an engineer who builds things that last.
+My goal is simple: master the fundamentals of ML, build intelligent systems that solve real problems, and grow into a researcher and engineer who pushes AI forward.
 
 ## 🤝 Connect
 
@@ -103,8 +103,8 @@ My goal is simple: strengthen my fundamentals, ship useful AI applications, and 
 ## 🎯 Current Goals
 
 - 🧠 Master Machine Learning and Deep Learning fundamentals
-- 🤖 Build practical AI-powered applications
-- 🐍 Sharpen Python and problem-solving skills
-- 🌐 Contribute to open source
+- 🤖 Build and deploy real-world AI / LLM systems
+- 🔬 Publish research in climate and healthcare AI
+- 🌐 Contribute to open-source ML projects
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a5f,100:3b82f6&height=100&section=footer" width="100%" />
