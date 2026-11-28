@@ -1,221 +1,222 @@
+<!-- Animated header -->
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:001a12,50:00a86b,100:00ff99&height=260&section=header&text=Danish%20Ali%20Mir&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Turning%20data%20into%20decisions%20%E2%80%A2%20Code%20into%20ideas&descSize=18&descAlignY=60" width="100%" alt="header" />
+</div>
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF7F&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+Student;Aspiring+AI%2FML+Engineer;Python+%7C+C%2B%2B+%7C+Rust+%7C+R;Exploring+RAG%2C+LLMs+%26+Machine+Learning;Building+Ideas+Into+Real+Projects" alt="Typing SVG" />
+<table>
+<tr>
+<td width="62%" valign="middle">
 
-### 🧠 Learning. Building. Innovating.
+### 👋 Hey, I'm Danish
 
-[![GitHub followers](https://img.shields.io/github/followers/Danish-Ali-Mir?style=for-the-badge&logo=github&color=00FF7F&labelColor=0D1117)](https://github.com/Danish-Ali-Mir)
-[![GitHub stars](https://img.shields.io/github/stars/Danish-Ali-Mir?style=for-the-badge&logo=github&color=00FF7F&labelColor=0D1117)](https://github.com/Danish-Ali-Mir?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=Danish-Ali-Mir&style=for-the-badge&color=00FF7F&label=PROFILE+VIEWS)](https://github.com/Danish-Ali-Mir)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00FF99&width=460&lines=BS+Artificial+Intelligence+Student+%F0%9F%8E%93;I+teach+machines+to+learn+%F0%9F%A4%96;Python+%7C+C%2B%2B+%7C+R+%7C+Rust+%7C+TypeScript;Currently+building+with+RAG+%2B+LLMs+%E2%9A%A1;Turning+ideas+into+real+projects+%F0%9F%9A%80" alt="Typing SVG" />
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Danish-Ali-Mir&label=Profile%20Views&color=00cc88&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/Danish-Ali-Mir?label=Followers&style=for-the-badge&color=00cc88&logo=github" />
+
+</td>
+<td width="38%" align="center" valign="middle">
+
+<img src="./snufkin.jpg" width="240" alt="Snufkin" />
+
+</td>
+</tr>
+</table>
 
 </div>
 
+<br>
+
+## ⚡ Who Am I?
+
+```python
+class DanishAliMir:
+    def __init__(self):
+        self.role      = "BS Artificial Intelligence Student"
+        self.focus     = ["Machine Learning", "RAG", "LLMs"]
+        self.languages = ["Python", "C++", "R", "Rust", "TypeScript"]
+        self.fuel      = "Curiosity + a lot of debugging"
+        self.mission   = "Build AI that solves real problems"
+
+    def say_hi(self):
+        return "Let's build something awesome together!"
+```
+
+- 🔭 Exploring **Machine Learning** and **Deep Learning** from the ground up
+- 🧠 Experimenting with **Retrieval-Augmented Generation** and **Large Language Models**
+- 🌍 Fascinated by AI for **climate, glaciers and healthcare**
+- 🌱 Always learning, always shipping, always breaking things (then fixing them)
+
 ---
 
-## 👨‍💻 About Me
+## 🛠️ Tech Arsenal
 
-I'm a **BS Artificial Intelligence student** passionate about technology, intelligent systems, and software development.
+<div align="center">
 
-I enjoy exploring different programming languages, experimenting with Machine Learning, and building projects that solve practical problems.
+**Languages**
 
-- 🎓 Studying BS Artificial Intelligence.
-- 🐍 Working with Python and exploring its AI/ML ecosystem.
-- 🤖 Interested in Machine Learning and Deep Learning.
-- 🧠 Exploring Retrieval-Augmented Generation (RAG) and Large Language Models (LLMs).
-- 📊 Interested in Data Science and Predictive Modeling.
-- 💻 Exploring software development with C++, Rust, TypeScript, and web technologies.
-- 🗄️ Working with relational databases and MySQL.
-- 🔬 Interested in AI research and real-world applications.
-- 🌱 Always learning and improving my technical skills.
+<img src="https://skillicons.dev/icons?i=python,cpp,r,rust,ts&perline=10" />
 
-> "The best way to learn technology is to build something with it."
+**Web**
 
----
+<img src="https://skillicons.dev/icons?i=html,css&perline=10" />
 
-## 🛠️ Tech Stack & Technologies
+**AI / ML & Data**
 
-### 💻 Programming Languages
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,numpy&perline=10" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,r,rust,ts&theme=dark" />
-</p>
+**Tools**
 
-### 🌐 Web Development
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,anaconda,linux&perline=10" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
-</p>
-
-### 🤖 AI, Machine Learning & Data Science
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,numpy,pandas&theme=dark" />
-</p>
-
-### 🗄️ Database Management
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-</p>
-
-### ⚙️ Tools & Development Platforms
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,anaconda,linux&theme=dark" />
-</p>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-Here are some of my projects and programming experiments.
+<div align="center">
 
-### 🧠 1. RepoMindcode
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**AI-Powered GitHub Repository Analyzer**
+### 🧬 RepoMindcode
+**AI-powered GitHub repo analyzer**
 
-An AI-powered GitHub repository analyzer exploring Retrieval-Augmented Generation (RAG) and Large Language Models (LLMs).
+Ask questions about any codebase. Built with **RAG + LLMs** to understand and explain repositories.
 
-**Highlights:**
-- AI-powered repository analysis.
-- RAG and LLM-based approach.
-- Organized project structure with backend, core, frontend, and scripts.
+[![View](https://img.shields.io/badge/View%20Repo-00cc88?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danish-Ali-Mir/RepoMindcode)
 
-**Technologies:** Python | RAG | LLMs
+</td>
+<td width="50%" valign="top">
 
-🔗 [View Repository](https://github.com/Danish-Ali-Mir/RepoMindcode)
+### 📊 Machine Learning Projects
+**Prediction & classification**
 
----
+Hands-on ML work including **Titanic survival classification** and **crop prediction**.
 
-### 🤖 2. Machine Learning Projects
+[![View](https://img.shields.io/badge/View%20Repo-00cc88?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danish-Ali-Mir/Machine-Learning-Projects)
 
-A collection of Machine Learning and Data Science experiments.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Projects include:**
-- 🚢 Titanic Dataset – Binary Classification.
-- 🌱 Crop Prediction Model.
+### 🧱 Data Structures Lab
+**C++ fundamentals**
 
-**Focus Areas:**
-- Data preprocessing.
-- Classification algorithms.
-- Predictive modeling.
-- Model experimentation.
+Linked lists, queues, sorting and more. Practice that sharpens problem-solving.
 
-**Technologies:** Python | Jupyter Notebook | Machine Learning
+[![View](https://img.shields.io/badge/View%20Repo-00cc88?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danish-Ali-Mir/Data-structures-lab-solutions)
 
-🔗 [View Repository](https://github.com/Danish-Ali-Mir/Machine-Learning-Projects)
+</td>
+<td width="50%" valign="top">
 
----
+### 🎮 Fun Projects
+**Experiments & games**
 
-### 💻 3. Data Structures & Algorithms
+A corrupted JPG cleaner and a **2D Meteorites Dodger** game. Where I build just for fun.
 
-A collection of C++ data structures and algorithm implementations developed through programming coursework and practice.
+[![View](https://img.shields.io/badge/View%20Repo-00cc88?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danish-Ali-Mir/Fun-projects)
 
-**Projects include:**
-- 🏥 Hospital Emergency Queue System.
-- 🚌 BRT Peshawar – Linked List Use Case.
-- 📊 Student Performance Analytics System.
-- 🔄 Bubble Sort.
-- 🔤 Balanced Brackets Checker.
-- 🎵 Music Player – Previous Track Functionality.
-- 🔗 Pointers and Linked List Exercises.
+</td>
+</tr>
+</table>
 
-**Technologies:** C++ | Data Structures | Algorithms
-
-🔗 [View Repository](https://github.com/Danish-Ali-Mir/Data-structures-lab-solutions)
-
----
-
-### 🎮 4. Fun Projects
-
-A collection of creative programming experiments and small software projects.
-
-**Projects include:**
-- 🧹 Corrupted JGG File Cleaner.
-- ☄️ Meteorites Dodger – 2D Game.
-
-**Focus:** Creative Programming | Problem Solving | Software Development
-
-**Technologies:** TypeScript | Software Development
-
-🔗 [View Repository](https://github.com/Danish-Ali-Mir/Fun-projects)
+</div>
 
 ---
 
 ## 🔬 Research Interests
 
-I'm interested in applying Artificial Intelligence and Machine Learning to real-world challenges.
-
-### 🌊 Glacier Melt & GLOF Risk Prediction
-Exploring Machine Learning and Genetic Algorithms for glacial lake risk assessment and future event prediction, particularly in Pakistan.
-
-### 😴 Sleep Apnea Severity Prediction
-Exploring Machine Learning approaches for predicting obstructive sleep apnea severity using patient-related data.
-
-### 🧬 Evolutionary Optimization
-Interested in Genetic Algorithms for feature selection, model optimization, and improving predictive performance.
-
-*These are research interests and developing project areas, not claims of completed implementations.*
-
----
-
-## 📊 GitHub Statistics
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Danish-Ali-Mir&show_icons=true&theme=merko&hide_border=true" alt="GitHub Statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danish-Ali-Mir&layout=compact&theme=merko&hide_border=true" alt="Top Languages" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Danish-Ali-Mir&theme=merko&hide_border=true" alt="GitHub Contribution Streak" />
+![ML](https://img.shields.io/badge/Predictive%20Analytics-00cc88?style=for-the-badge)
+![GA](https://img.shields.io/badge/Genetic%20Algorithms-00a86b?style=for-the-badge)
+![Climate](https://img.shields.io/badge/Climate%20Prediction-009960?style=for-the-badge)
+![GLOF](https://img.shields.io/badge/GLOF%20Risk%20Prediction-008a55?style=for-the-badge)
+![Health](https://img.shields.io/badge/Healthcare%20ML-007a4b?style=for-the-badge)
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## 📈 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Danish-Ali-Mir&bg_color=0d1117&color=00ff7f&line=00ff7f&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Danish-Ali-Mir&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danish-Ali-Mir&layout=compact&theme=chartreuse-dark&hide_border=true" />
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=Danish-Ali-Mir&theme=chartreuse-dark&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 🎯 Current Goals
-
-- [ ] Strengthen Python and Machine Learning fundamentals.
-- [ ] Build more practical AI/ML applications.
-- [ ] Explore Deep Learning and Neural Networks.
-- [ ] Improve my understanding of RAG and LLMs.
-- [ ] Develop projects using different programming languages.
-- [ ] Improve problem-solving and algorithmic skills.
-- [ ] Contribute to open-source projects.
-- [ ] Explore research-driven AI applications.
-
----
-
-## 🤝 Let's Connect!
-
-I'm always interested in connecting with developers, AI enthusiasts, researchers, and people who enjoy building innovative projects.
+## 🏆 Trophies
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=00FF7F)](https://github.com/Danish-Ali-Mir)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF7F)](https://www.linkedin.com/in/danish-ali-mir-51428b367/)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-0D1117?style=for-the-badge&logo=leetcode&logoColor=00FF7F)](https://leetcode.com/u/Danish_Ali_Mir_Coder/)
-
-<br/>
-
-### 💚 Thanks for visiting my profile!
-
-**Keep Learning. Keep Building. Keep Growing.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00FF7F&height=120&section=footer" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=Danish-Ali-Mir&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
 
 </div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Danish-Ali-Mir/Danish-Ali-Mir/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Danish-Ali-Mir/Danish-Ali-Mir/output/github-snake.svg" />
+  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/Danish-Ali-Mir/Danish-Ali-Mir/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+## 📊 Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Danish-Ali-Mir&theme=react-dark&bg_color=0d1117&color=00ff99&line=00cc88&point=ffffff&area=true&area_color=00cc88&hide_border=true" width="100%" alt="Contribution Graph" />
+
+</div>
+
+---
+
+## 🎯 Current Missions
+
+- [ ] 🧠 Master ML and Deep Learning fundamentals
+- [ ] 🤖 Ship AI-powered apps people can actually use
+- [ ] 🐍 Level up Python and problem-solving
+- [ ] 🔬 Dive into advanced AI research
+- [ ] 🌐 Contribute to open source
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Danish-Ali-Mir">
+<img src="https://img.shields.io/badge/GitHub-Danish--Ali--Mir-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=00FF99&center=true&width=500&lines=Keep+exploring.;Keep+learning.;Keep+building." alt="motto" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001a12,50:00a86b,100:00ff99&height=120&section=footer&animation=twinkling" width="100%" />
