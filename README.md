@@ -2,16 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a5f,100:3b82f6&height=220&section=header&text=Danish%20Ali%20Mir&fontSize=58&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Deep%20Learning%20%E2%80%A2%20LLMs&descSize=18&descColor=c9d1d9&descAlignY=60" width="100%" alt="banner" />
 
-# Hi 👋, I'm Danish
 
 ### AI / ML Engineer
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=%3E+Training+models%2C+breaking+things;%3E+Teaching+machines+to+learn;%3E+Python+%7C+C%2B%2B+%7C+R+%7C+Rust;%3E+Building+with+RAG+%2B+LLMs;%3E+Keep+exploring.+Keep+building." alt="Typing SVG" />
 
 Turning data into decisions and ideas into working projects.
-
-<img src="https://komarev.com/ghpvc/?username=Danish-Ali-Mir&label=Profile%20Views&color=3b82f6&style=flat" />
-<img src="https://img.shields.io/github/followers/Danish-Ali-Mir?label=Followers&style=flat&color=3b82f6" />
 
 </div>
 
