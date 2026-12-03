@@ -13,9 +13,13 @@ Turning data into decisions and ideas into working projects.
 
 ## 🚀 About Me
 
+
 <div align="center">
-<img src="./snufkin.jpg" width="220" alt="Snufkin" />
+  <img src="./Serene%20Sky%20Traveler%20Banner%20(1).png"
+       width="80%"
+       alt="Serene Sky Traveler Banner" />
 </div>
+
 
 **Danish Ali Mir** here, an AI / ML engineer (BS Artificial Intelligence) who loves training models and turning data into real predictions.
 
