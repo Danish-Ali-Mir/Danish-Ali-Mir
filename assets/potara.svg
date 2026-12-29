@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 56" width="960" height="56">
+  <defs>
+    <linearGradient id="rose">
+      <stop stop-color="#f31b76" stop-opacity="0"/>
+      <stop offset=".8" stop-color="#f31b76"/>
+      <stop offset="1" stop-color="#ff85bf"/>
+    </linearGradient>
+    <radialGradient id="gem" cx=".32" cy=".22" r=".78">
+      <stop stop-color="#eaff91"/>
+      <stop offset=".42" stop-color="#7ad82a"/>
+      <stop offset=".82" stop-color="#128130"/>
+      <stop offset="1" stop-color="#034522"/>
+    </radialGradient>
+    <g id="streak" fill="url(#rose)">
+      <path d="M0 32 457 24l-11 6Z M175 40l257-7-10 3Z M287 25l130-6-12 4Z"/>
+      <path d="m420 20 17-8-7 7Z M447 36l13-4-8 6Z"/>
+    </g>
+  </defs>
+  <use href="#streak"/>
+  <use href="#streak" transform="translate(960) scale(-1 1)"/>
+  <g stroke="#532009" stroke-width="1.8">
+    <path fill="#ffce4c" d="M477 8h6v15h-6z"/>
+    <circle fill="#ffdc62" cx="480" cy="7" r="5"/>
+    <circle fill="#ffe274" cx="480" cy="33" r="16"/>
+    <circle fill="url(#gem)" cx="480" cy="33" r="13"/>
+  </g>
+  <ellipse fill="white" cx="475" cy="27" rx="3.5" ry="2" transform="rotate(-35 475 27)"/>
+</svg>

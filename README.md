@@ -1,95 +1,44 @@
-<div align="center">
+<p>
+  <img src="./assets/goku-black-rose.png" width="100%" alt="Danish Ali Mir, AI / ML Engineer, alongside Goku Black in Super Saiyan Rosé form" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a5f,100:3b82f6&height=220&section=header&text=Danish%20Ali%20Mir&fontSize=58&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Deep%20Learning%20%E2%80%A2%20LLMs&descSize=18&descColor=c9d1d9&descAlignY=60" width="100%" alt="banner" />
+I’m **Danish Ali Mir**, an AI/ML engineer (BS Artificial Intelligence). I train computer vision models and use local language models to help developers explore unfamiliar code.
 
+**When should a model say “I’m not sure”?** That question shapes two of my projects. LeafLab asks for another photo when a leaf looks unfamiliar. My waste sorting app skips detailed disposal advice when it can’t identify the material confidently.
 
-### AI / ML Engineer
+## <img src="./assets/rose-slashes.svg" width="26" alt="" /> Featured projects
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=%3E+Training+models%2C+breaking+things;%3E+Teaching+machines+to+learn;%3E+Python+%7C+C%2B%2B+%7C+R+%7C+Rust;%3E+Building+with+RAG+%2B+LLMs;%3E+Keep+exploring.+Keep+building." alt="Typing SVG" />
+**[LeafLab](https://github.com/Danish-Ali-Mir/LeafLab-AI-Plant-Disease-Detector)** · `PyTorch` `Streamlit` `Ollama`<br>
+Checks tomato, potato and bell pepper leaves for signs of disease. It runs locally and shows the model’s confidence alongside an estimate of leaf discoloration.
 
-Turning data into decisions and ideas into working projects.
+**[RepoMindcode](https://github.com/Danish-Ali-Mir/RepoMindcode)** · `Python` `ChromaDB` `Qwen`<br>
+Retrieves relevant code to answer questions about a GitHub repository. Dependency graphs show which files a change could affect.
 
-</div>
+**[Waste Sorting Assistant](https://github.com/Danish-Ali-Mir/waste-sorting-assistant)** · `MobileNetV2` `FastAPI` `Ollama`<br>
+Suggests how to dispose of or reuse household items from a photo. On the TrashNet test set, class weighting raised recall for general trash from **78% to 90%**, while precision fell from 91% to 75%.
 
-## 🚀 About Me
+[More ML projects](https://github.com/Danish-Ali-Mir/Machine-Learning-Projects) · [C++ data structures](https://github.com/Danish-Ali-Mir/Data-structures-lab-solutions) · [Python side projects](https://github.com/Danish-Ali-Mir/Fun-projects)
 
+## <img src="./assets/rose-slashes.svg" width="26" alt="" /> Toolkit
 
-<div align="center">
-  <img src="./Serene%20Sky%20Traveler%20Banner%20(1).png"
-       width="80%"
-       alt="Serene Sky Traveler Banner" />
-</div>
+- **Languages** · Python, C++, R, Rust, TypeScript, HTML, CSS
+- **Machine learning** · PyTorch, TensorFlow, scikit-learn, NumPy
+- **Language models** · Retrieval-augmented generation (RAG), ChromaDB, Ollama
+- **Apps and tools** · FastAPI, Streamlit, MySQL, Git, GitHub, Linux, VS Code, Anaconda
 
+## <img src="./assets/rose-slashes.svg" width="26" alt="" /> Research interests
 
-**Danish Ali Mir** here, an AI / ML engineer (BS Artificial Intelligence) who loves training models and turning data into real predictions.
+I want to explore how glacier melt data can help predict **glacial lake outburst floods**. I’m also interested in climate forecasting, genetic algorithms and how to evaluate machine learning models for healthcare.
 
-I work with **Machine Learning, Deep Learning, Retrieval-Augmented Generation (RAG) and Large Language Models**, and I use Python to build and test everything I learn. I'm especially drawn to research problems that matter, like **climate prediction, glacier melt and flood risk, and healthcare AI**.
+## <img src="./assets/rose-slashes.svg" width="26" alt="" /> GitHub activity
 
-My goal is simple: master the fundamentals of ML, build intelligent systems that solve real problems, and grow into a researcher and engineer who pushes AI forward.
-
-## 🤝 Connect
-
-<div align="center">
-
-<a href="https://github.com/Danish-Ali-Mir"><img src="https://skillicons.dev/icons?i=github" /></a>
-&nbsp;&nbsp;&nbsp;
-<!-- Add LinkedIn: <a href="https://www.linkedin.com/in/YOUR-LINK"><img src="https://skillicons.dev/icons?i=linkedin" /></a> -->
-<!-- Add Email: <a href="mailto:YOUR-EMAIL"><img src="https://skillicons.dev/icons?i=gmail" /></a> -->
-
-</div>
-
-## 💻 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,r,rust,ts,html,css,tensorflow,pytorch,sklearn,numpy,mysql,git,github,vscode,anaconda,linux" />
-
-</div>
-
-## 🧪 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [**RepoMindcode**](https://github.com/Danish-Ali-Mir/RepoMindcode) | AI-powered GitHub repo analyzer that answers questions about any codebase | Python, RAG, LLMs |
-| [**Machine Learning Projects**](https://github.com/Danish-Ali-Mir/Machine-Learning-Projects) | Titanic survival classification and crop prediction | Python, scikit-learn |
-| [**Data Structures Lab**](https://github.com/Danish-Ali-Mir/Data-structures-lab-solutions) | Linked lists, queues, sorting and more | C++ |
-| [**Fun Projects**](https://github.com/Danish-Ali-Mir/Fun-projects) | A corrupted JPG cleaner and a 2D Meteorites Dodger game | Python |
-
-## 🔬 Research Interests
-
-`Predictive Analytics` · `Genetic Algorithms` · `Climate Prediction` · `GLOF Risk Prediction` · `Healthcare ML`
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Danish-Ali-Mir&theme=city_lights&hide_border=false&border_radius=5" />
-
-<br><br>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Danish-Ali-Mir&show_icons=true&theme=tokyonight&border_radius=5&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danish-Ali-Mir&layout=compact&theme=tokyonight&border_radius=5" />
-
-</div>
-
-
-## ⌘ Commit Activity
-
-<div align="center">
+<p align="center">
+  <a href="https://github.com/Danish-Ali-Mir"><img src="https://streak-stats.demolab.com?user=Danish-Ali-Mir&amp;background=100A11&amp;border=50213C&amp;stroke=50213C&amp;ring=FF3987&amp;fire=FF3987&amp;currStreakNum=FFF6F4&amp;currStreakLabel=FF609F&amp;sideNums=FFF6F4&amp;sideLabels=FF609F&amp;dates=E5C6D7" alt="Danish’s total GitHub contributions and current and longest streaks" /></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Danish-Ali-Mir/Danish-Ali-Mir/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Danish-Ali-Mir/Danish-Ali-Mir/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man eating my contributions" src="https://raw.githubusercontent.com/Danish-Ali-Mir/Danish-Ali-Mir/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Danish-Ali-Mir/Danish-Ali-Mir/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man moving through Danish’s GitHub contribution calendar" />
 </picture>
 
-</div>
-
-## 🎯 Current Goals
-
-- 🧠 Master Machine Learning and Deep Learning fundamentals
-- 🤖 Build and deploy real-world AI / LLM systems
-- 🔬 Publish research in climate and healthcare AI
-- 🌐 Contribute to open-source ML projects
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a5f,100:3b82f6&height=100&section=footer" width="100%" />
+<img src="./assets/potara.svg" width="100%" alt="" />
