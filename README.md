@@ -4,7 +4,7 @@
 
 I’m **Danish Ali Mir**, an AI/ML engineer (BS Artificial Intelligence). I train computer vision models and use local language models to help developers explore unfamiliar code.
 
-[**Explore my project portfolio**](https://github.com/Danish-Ali-Mir/Danish-Ali-Mir/blob/main/docs/README.md) · [All repositories](https://github.com/Danish-Ali-Mir?tab=repositories)
+[**View interactive portfolio**](https://danish-ali-mir.github.io/Danish-Ali-Mir/) · [Project case studies](https://github.com/Danish-Ali-Mir/Danish-Ali-Mir/blob/main/docs/README.md) · [All repositories](https://github.com/Danish-Ali-Mir?tab=repositories)
 
 **When should a model say “I’m not sure”?** That question shapes two of my projects. LeafLab asks for another photo when a leaf looks unfamiliar. My waste sorting app skips detailed disposal advice when it can’t identify the material confidently.
 

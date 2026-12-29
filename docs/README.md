@@ -2,7 +2,7 @@
 
 I build local tools for examining plant leaves, sorting household waste and understanding code. Across these projects, I ask what evidence a model should show someone before they act on its answer.
 
-[LeafLab](#leaflab) · [RepoMindcode](#repomindcode) · [Waste Sorting Assistant](#waste-sorting-assistant) · [Research interests](#research-interests)
+[**View interactive portfolio**](https://danish-ali-mir.github.io/Danish-Ali-Mir/) · [LeafLab](#leaflab) · [RepoMindcode](#repomindcode) · [Waste Sorting Assistant](#waste-sorting-assistant) · [Research interests](#research-interests)
 
 ## LeafLab
 
