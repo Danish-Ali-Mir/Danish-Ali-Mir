@@ -1,8 +1,6 @@
-# Danish Ali Mir
+<img src="../assets/portfolio-cover.png" width="100%" alt="Danish Ali Mir, AI / ML engineer working on computer vision and language models" />
 
-**AI / ML Engineer** · Computer vision and language models
-
-I build local tools for examining plant leaves, sorting household waste and understanding code. A question connects these projects. What evidence should a model show someone before they act on its answer?
+I build local tools for examining plant leaves, sorting household waste and understanding code. Across these projects, I ask what evidence a model should show someone before they act on its answer.
 
 [LeafLab](#leaflab) · [RepoMindcode](#repomindcode) · [Waste Sorting Assistant](#waste-sorting-assistant) · [Research interests](#research-interests)
 
