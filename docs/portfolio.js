@@ -88,7 +88,6 @@ function render(index) {
     ctx.beginPath(); ctx.arc(x,y,9,0,Math.PI*2); ctx.fill();
     ctx.strokeStyle='white'; ctx.lineWidth=3; ctx.stroke();
   });
-  document.querySelector('figcaption b').textContent = 'Fig. 0'+(index+1);
   document.querySelector('figcaption span').textContent = name;
 }
 let active=0;
