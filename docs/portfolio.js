@@ -3,7 +3,7 @@ const overview = document.querySelector('#overview');
 for (const trigger of document.querySelectorAll('[data-project]')) {
   trigger.addEventListener('click', () => {
     const source = document.getElementById(trigger.dataset.project);
-    document.querySelector('#project-title').textContent = trigger.textContent.trim();
+    document.querySelector('#project-title').textContent = trigger.firstChild.textContent.trim();
     overview.replaceChildren(source.content.cloneNode(true));
     dialog.showModal();
     dialog.scrollTop = 0;
